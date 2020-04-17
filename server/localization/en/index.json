@@ -1,0 +1,88 @@
+{
+  "title": "Home",
+  "text": {
+    "more": "Detail",
+    "why": "Why GREENS",
+    "order": "To place an order"
+  },
+  "slider": [
+    {
+      "image": "slide_1",
+      "text": "Innovative product of new generation"
+    },
+    {
+      "image": "slide_2",
+      "text": "For athletes"
+    },
+    {
+      "image": "slide_3",
+      "text": "For healthy and happy people"
+    },
+    {
+      "image": "slide_4",
+      "text": "For productive businessmen"
+    },
+    {
+      "image": "slide_5", 
+      "text": "For people of older generation"
+    }
+  ],
+  "description": [
+    {
+      "headers": "About Greens",
+      "img": "about-1.jpg",
+      "text": "GREENS is the world's first product, consisting of 55 unique, natural ingredients. All the fruits of the world were collected in one spoon for developing people who want to “pump out” not only their spirit, but also their body."
+    },
+    {
+      "headers": "Perfect gift",
+      "img": "about-2.jpg",
+      "text": "GREENS is the best gift for people of any age and gender. It will help improve and enrich the life of a person."
+    }
+  ],
+  "cards": [
+    {
+      "header": "GREENS",
+      "img": "card-1.jpg",
+      "text": "GREENS with flax seeds is an innovative product created for those who want to maintain their health in our difficult times.",
+      "link": "/"
+    }, {
+      "header": "PRODUCT COMPOSITION",
+      "img": "card-2.jpg",
+      "text": "GREENS is the world's first product consisting of 55 unique, natural ingredients.",
+      "link": "/composition"
+    }, {
+      "header": " PROPERTIES OF GREENS COMPONENTS",
+      "img": "card-3.jpg",
+      "text": "An average person can lose 2–5 kg within 3 months as a result of getting rid of toxins and other harmful accumulations in the body.",
+      "link": "/properties"
+    }, {
+      "header": "FOR WHOM",
+      "img": "card-4.jpg",
+      "text": "GREENS is not just a product, it is a whole movement of people who are committed to development. Help us improve your body.",
+      "link": "/for-whom"
+    }, {
+      "header": "ABOUT COMPANY AND CERTIFICATES",
+      "img": "card-5.jpg",
+      "text": "ARCONA: \"We are convinced that Good Health is better than the greatest wealth!\"",
+      "link": "/about"    
+    }, {
+      "header": "TO PLACE AN ORDER",
+      "img": "card-6.jpg",
+      "text": "We employ first-class specialists to help you decide on a purchase and place an order.",
+      "link": "/buy"       
+    }
+  ],
+  "advantages": [
+    "The unique product which does not have analogs in the market.",
+    "Consists of 55 herbs and ingredients that perfectly complement each other.",
+    "You free yourself from searching and buying hundreds of cans of vitamins and vitamin complexes.",
+    "You save money because, to provide the body with all the necessary nutrients who are in the same can GREENS, from other manufacturers you would need 10-15 packs of various types of vitamins.",
+    "Completely consists of natural, pure products. ",
+    "Fully diluted in the water, has a pleasant taste.",
+    "The main thing is your body will thank you! Help your body, because it tries so hard to help you live a happy and colorful life!"
+  ],
+  "buy": {
+    "header": "LIMITED EDITION",
+    "text": "GREENS is an elite product and its quantity is limited due to the time-consuming production process. When creating GREENS, dozens of herbs and components are collected at different times of the year and from different parts of the world. Have time to help yourself and improve your loved ones now!"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Maksājums ir veiksmīgi pabeigts",
+  "orderStatus": "Maksājums ir veiksmīgi pabeigts",
+  "personal": {
+      "header": "Klientu informācija",
+      "table": ["Vārds", "Uzvārds", "Email"]
+  },
+  "address": {
+    "header": "Adrese",
+    "table": ["Pilsēta", "Iela", "Pasta indekss"]
+  },
+  "order": {
+    "header": "Pasūtījuma dati",
+    "table": ["Pasūtījuma numurs", "Produkta daudzums", "Cena", "Statuss"]
+  }
+}

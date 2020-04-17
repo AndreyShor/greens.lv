@@ -1,0 +1,69 @@
+{
+  "title": "Greens sastāvdaļu īpašības",
+  "present": {
+    "header": "Greens sastāvdaļu īpašības",
+    "text": "Jūs būsiet pārsteigti"
+  },
+  "effects": [
+    {
+      "img": "prop-1.jpg",
+      "header": "Veicina holesterīna līmeņa samazināšanos asinīs",
+      "desc": "Greens sastāvā iekļautā havajiešu spirulīna labvēlīgi ietekmē sirds un asinsvadu darbību, veicina holesterīna līmeņa samazināšanos asinīs, kontrolē pareizu šūnu veidošanos un nervu impulsu pārraidi."
+    },
+    {
+      "img": "prop-2.jpg",
+      "header": "Paaugstina organisma izturību pret fiziskām slodzēm",
+      "desc": "Greens sastāvā iekļautā miežu dzinumu pulverveida sula: vitamīnu, mikroelementu un augu olbaltumvielu avots. Paaugstina izturību, uzlabo garastāvokli."
+    },
+    {
+      "img": "prop-3.jpg",
+      "header": "Stimulē acs tīkleni",
+      "desc": "Greens sastāvā iekļautais melleņu pulveris – C, B vitamīnu un pantotēnskābes avots. Uzlabo gremošanu un asins sastāvu, veicina redzes asuma paaugstināšanos, jo īpaši — krēslā, noņem acu nogurumu pēc darba pie datora."
+    },
+    {
+      "img": "prop-4.jpg",
+      "header": "Veicina toksīnu izvadīšanu, normalizē vielmaiņu",
+      "desc": "Greens sastāvā iekļautais spinātu pulveris veicina toksīnu izvadīšanu, normalizē vielmaiņu, uzlādē ar enerģiju. Tas ir vitamīnu, mikroelementu, augu proteīna, šķiedrvielu, piesātināto un nepiesātināto taukskābju avots."
+    },
+    {
+      "img": "prop-5.jpg",
+      "header": "Iedarbojas kā antidepresants",
+      "desc": "Greens sastāvā iekļautais tomāts satur lielu fitoncīdu un likopīna daudzumu. Iedarbojas kā antidepresants, cīnās ar vīrusiem un baktērijām. Uzlabo gremošanu."
+    },
+    {
+      "img": "prop-6.jpg",
+      "header": "Pazīstams ar spēju stimulēt imunitāti, veicināt potences paaugstināšanu",
+      "desc": "Greens sastāvā iekļautais pētersīļu pulveris pazīstams ar spēju stimulēt imunitāti, veicināt potenci un normalizēt asinsradi."
+    },
+    {
+      "img": "prop-7.jpg",
+      "header": "Veicina organisma jutības pret stresu samazināšanu",
+      "desc": "Greens sastāvā iekļautais brokoļu pulveris palīdz samazināt organisma jutību pret stresu, novērš aterosklerozes attīstību, cīnās ar brīvajiem radikāļiem."
+    },
+    {
+      "img": "prop-8.jpg",
+      "header": "Uzlabo spēju pretoties vīrusu infekcijām un saaukstēšanās slimībām",
+      "desc": "Greens sastāvā iekļautais dzeltenā ingvera sakņu un sakneņu ekstrakts uzlabo galvas smadzeņu darbību, paaugstina imunitāti, kā arī spēju pretoties vīrusu infekcijām un saaukstēšanās slimībām. Normalizē vielmaiņu un asinsriti."
+    },
+    {
+      "img": "prop-9.jpg",
+      "header": "Maigi optimizē hormonālo vielmaiņu",
+      "desc": "Greens sastāvā iekļautais lakrica saknes ekstrakts maigi optimizē hormonālo vielmaiņu, paaugstina imunitāti un noturību pret stresu."
+    },
+    {
+      "img": "prop-10.jpg",
+      "header": "Spēcīgs antioksidants",
+      "desc": "Greens sastāvā iekļautais plūmju pulveris uzlabo vielmaiņu, sekmē gremošanas trakta darbību. Satur lielu E vitamīna — spēcīga antioksidanta — daudzumu, kas aizkavē organisma novecošanu un visu organisma šūnu bojājumu."
+    },
+    {
+      "img": "prop-11.jpg",
+      "header": "Aizkavē II tipa cukura diabēta attīstību.",
+      "desc": "Greens sastāvā iekļautā amilāze — ferments, kas saliktos ogļhidrātus pārvērš vienkāršajos. Uzlabo aizkuņģa dziedzera darbību, aizkavē II tipa cukura diabēta attīstību."
+    },
+    {
+      "img": "prop-12.jpg",
+      "header": "Novērš lieko tauku nogulsnēšanos.",
+      "desc": "Greens sastāvā iekļautais enzīms papaīns, kas sašķeļ olbaltumvielas un ogļhidrātus, veicina pareizu gremošanu un aizkavē lieko tauku nogulsnēšanos."
+    }
+  ]
+}

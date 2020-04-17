@@ -1,0 +1,72 @@
+{
+  "title": "Купить",
+  "currency": "€",
+  "buttonText": "Далее",
+  "checkbox_text": "Я принимаю ",
+  "checkbox_link": " политику конфиденциальности и правила",
+
+  "delivery": {
+
+      "title": "Доставка товара.",
+      "text": "На территории Латвийской республики доставка товара осуществляется бесплатно."
+  },
+
+  "productInfo": {
+    "header": "Количеcтво товара",
+
+    "inputs": [
+      {
+        "name": "count",
+        "placeholder": "Количество товара",
+        "type": "number"
+      },
+      {
+        "name": "promo",
+        "placeholder": "Промокод",
+        "type": "number"
+      }
+    ]
+  },
+  "clientInfo": {
+    "header": "Информация о клиенте",
+    "inputs": [
+      {
+        "name": "name",
+        "placeholder": "Имя"
+      },
+      {
+        "name": "family",
+        "placeholder": "Фамилия"
+      },
+      {
+        "name": "email",
+        "placeholder": "E-mail"
+      },
+      {
+        "name": "number",
+        "placeholder": "Номер телефона в международном формате"
+      }
+    ]
+  },
+  "adressInfo": {
+    "header": "Адрес доставки",
+    "inputs": [
+      {
+        "name": "city",
+        "placeholder": "Город"
+      },
+      {
+        "name": "street",
+        "placeholder": "Улица"
+      },
+      {
+        "name": "house",
+        "placeholder": "Дом, Квартира"
+      },
+      {
+        "name": "post",
+        "placeholder": "Почтовый индекс"
+      }
+    ]
+  }
+}

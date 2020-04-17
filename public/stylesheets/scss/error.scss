@@ -1,0 +1,37 @@
+section.error {
+  @extend .p-5;
+  cursor: default;
+
+  h2 {
+    @extend .my-5;
+    font: bold 5rem / 5rem "Raleway-Regular";
+    color: #202020;
+    text-align: center;
+    text-shadow: 0 0 1px #888888;
+  }
+
+  p {
+    font: bold 2rem / 2rem "Raleway-Regular";
+    color: #363636;
+    text-align: center;
+  }
+
+  div.link {
+    @extend .my-5;
+    text-align: center;
+
+    a {
+      @extend .p-2;
+      display: inline;
+      font: bold 1.5rem / 1.5rem Arial;
+      color: #1e7526;
+      background-color: #d8d8d8;
+      border-radius: 5px;
+      transition: background-color .5s ease;
+
+      &:hover {
+        background-color: #222222;
+      }
+    }
+  }
+}

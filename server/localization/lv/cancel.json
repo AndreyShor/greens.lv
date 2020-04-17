@@ -1,0 +1,16 @@
+{
+  "title": "Pasūtījums ir atcelts",
+  "orderStatus": "Pasūtījums ir atcelts",
+  "personal": {
+      "header": "Klientu informācija",
+      "table": ["Vārds", "Uzvārds", "Email"]
+  },
+  "address": {
+    "header": "Adrese",
+    "table": ["Pilsēta", "Iela", "Pasta indekss"]
+  },
+  "order": {
+    "header": "Pasūtījuma dati",
+    "table": ["Pasūtījuma numurs", "Produkta daudzums", "Cena", "Statuss"]
+  }
+}

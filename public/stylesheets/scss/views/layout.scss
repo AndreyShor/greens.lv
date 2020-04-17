@@ -1,0 +1,291 @@
+header.header {
+  @extend .p-4;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 0 5px #636873;
+  background: #f9f9f9;
+
+  a.logo {
+    width: 150px;
+    height: 40px;
+
+    img {
+      outline: none;
+      width: inherit;
+      height: inherit;
+    }
+  }
+
+  nav.menu {
+    display: block;
+    ul.inline {
+      display: flex;
+      justify-content: center;
+  
+      li {
+        @extend .mx-1;
+        display: block;
+        line-height: 40px;
+  
+        a {
+          @extend .p-2;
+          font: 300 1.2rem "Raleway-Regular";
+          color: #636873;
+          text-transform: uppercase;
+          border-radius: 5px;
+          transition: all .4s ease-out;
+
+          &.active-link {
+            color: #fff;
+            box-shadow: 0 0 3px #636873;
+            background-color: #99cc00;
+          }
+
+          &:hover {
+            color: #fff;
+            box-shadow: 0 0 3px #636873;
+            background-color: #0C5100;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+main.wrapper {
+  max-width: $widthWrapper;
+  width: 100%;
+  background-color: #fff;
+  margin: 0 auto;
+}
+
+footer.footer {
+  @extend .p-5;
+  display: flex;
+  justify-content: space-between;
+  background: #0C5100;
+
+  .contact {
+    cursor: default;
+
+    img {
+      display: block;
+      width: 120px;
+      height: 40px;
+    }
+
+    p.phone {
+      @extend .my-3;
+      font: bold 2rem Arial;
+      color: #99cc00;
+    }
+
+    p.adress {
+      @extend .mb-2;
+      font: 400 0.9rem "Raleway-Regular";
+      letter-spacing: 1px;
+      color: rgba(155, 171, 193, 0.5);
+    }
+
+    p.company {
+      @extend .mb-2;
+      font: 400 0.9rem "Raleway-Regular";
+      letter-spacing: 1px;
+      color: rgba(155, 171, 193, 0.5);
+    }
+
+    p.copyright {
+      font: 400 0.9rem "Raleway-Regular";
+      letter-spacing: 1px;
+      color: rgba(155, 171, 193, 0.5);  
+    }
+
+    p.reg_number {
+      font: 400 0.9rem "Raleway-Regular";
+      letter-spacing: 1px;
+      color: rgba(155, 171, 193, 0.5);  
+    }
+  }
+
+  .aside {
+    cursor: default;
+
+    nav.menu {
+      @extend .mb-3, .p-2;
+      border-radius: 3px;
+      display: inline-block;
+
+      ul.inline {
+        display: flex;
+    
+        li {
+          @extend .mx-1;
+          display: block;
+    
+          a {
+            @extend .p-2;
+            font: 300 0.8rem "Raleway-Regular";
+            color: #fff;
+            text-transform: uppercase;
+            border-radius: 3px;
+            transition: all .4s ease-out; 
+            
+            &:hover {
+              color: #fff;
+              box-shadow: 0 0 3px #444649;
+              background-color: #0a3806;
+            }
+          }
+        }
+      }
+    }
+
+
+    section.contacts {
+      display: flex;
+      justify-content: space-between;
+
+      div.VMlogo {
+        padding-left: 10px;
+      }
+
+
+      aside.socials {
+        cursor: default;
+        display: flex;
+        justify-content: space-between;
+
+        ul.inline {
+          display: flex;
+
+          li {
+            @extend .mr-2;
+            width: 50px;
+            height: 50px;
+            text-align: center;
+            border-radius: 3px;
+            background-color: #18680f;
+
+            &:last-child {
+              margin: 0 !important;
+            }
+
+            a {
+              font-size: 1.5rem;
+              width: 50px;
+              line-height: 50px;
+              transition: background-color .5s ease;
+              border-radius: inherit;
+            
+              &:hover {
+                background-color: #0a3806;
+              }
+            }
+          }
+        }
+      }
+
+      aside.language {
+        display: flex;
+
+        select.languageSwitcher {
+          @extend .p-2;
+          font: bold 1.2rem Arial;
+          cursor: pointer;
+          width: 200px;
+          height: 50px;
+          outline: none;
+          border: none;
+          color: #f9f9f9;
+          background-color: #18680f;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: $width-SX - 1px) {
+  section.contacts div.VMlogo {
+    padding-bottom: 20px;
+    padding-left: 50px;
+  }
+}
+
+@media screen and (max-width: $width-MX - 1px) {
+
+  header.header {
+    flex-direction: column;
+    align-items: center;
+
+    a.logo {
+      width: 100%;
+      flex: 1 1 auto;
+      text-align: center;
+      margin-bottom: 20px;
+      img {
+        width: 120px;
+        height: 40px;
+      }
+    }
+
+    nav.menu {
+      width: 100%;
+
+      ul.inline {
+        flex-direction: column;
+        text-align: center;
+
+        li {
+          margin-top: 5px;
+          margin-bottom: 5px;
+
+          a {
+            font: bold 1.2rem 'Raleway-Regular';
+          }
+        }
+      }
+    }
+  }
+
+  footer.footer {
+    flex-direction: column;
+    align-items: center;
+
+    div.contact {
+      text-align: center;
+      img {
+        margin: 0 auto;
+      }
+    }
+
+    div.aside {
+      margin: 20px 0;
+      order: -1;
+
+      nav.menu {
+        display: none;
+      }
+
+      section.contacts {
+        flex-direction: column;
+
+        img {
+          margin-left: 21px;
+        }
+        ul.inline{
+          margin-top: 20px;
+        }
+
+        aside.language {
+          justify-content: center;
+          margin: 20px 0;
+
+          select.languageSwitcher {
+            width: 230px;
+          }
+        }
+      }
+    }
+  }
+}

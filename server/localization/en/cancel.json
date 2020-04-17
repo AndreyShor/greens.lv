@@ -1,0 +1,16 @@
+{
+  "title": "Order cancelled",
+  "orderStatus": "Order cancelled",
+  "personal": {
+      "header": "Customer information",
+      "table": ["Name", "Surname", "Email"]
+  },
+  "address": {
+    "header": "Address",
+    "table": ["City", "Street", "Postcode"]
+  },
+  "order": {
+    "header": "Order details",
+    "table": ["Order number", "Amount of product", "Price", "Status"]
+  }
+}

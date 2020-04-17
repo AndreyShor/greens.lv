@@ -1,0 +1,112 @@
+{
+  "links": [
+    {
+      "name": "Galvenā",
+      "link": "/"
+    },
+    {
+      "name": "Sastāvs",
+      "link": "/composition"
+    },
+    {
+      "name": "Greens komponentu īpašības",
+      "link": "/properties"
+    },
+    {
+      "name": "Kam tas ir paredzēts",
+      "link": "/for-whom"
+    },
+    {
+      "name": "Par uzņēmumu",
+      "link": "/about"
+    },
+    {
+      "name": "Nopirkt Greens",
+      "link": "/buy"
+    }
+  ],
+
+  "links_policy": [
+    {
+      "name": "Galvenā",
+      "link": "/"
+    },
+    {
+      "name": "Sastāvs",
+      "link": "/composition"
+    },
+    {
+      "name": "Greens komponentu īpašības",
+      "link": "/properties"
+    },
+    {
+      "name": "Kam tas ir paredzēts",
+      "link": "/for-whom"
+    },
+    {
+      "name": "Par uzņēmumu",
+      "link": "/about"
+    },
+
+    {
+      "name": "Noteikums",
+      "link": "/policy"
+    }
+
+  ],
+
+  "socials": [
+    {
+      "class": "fab fa-facebook-f",
+      "link": "https://www.facebook.com/WWW.GREENS.SU/"
+    },
+    {
+      "class": "fab fa-twitter",
+      "link": "https://twitter.com/Greens_su"
+    },
+    {
+      "class": "fab fa-vk",
+      "link": "https://vk.com/greenssu"
+    },
+    {
+      "class": "fab fa-instagram",
+      "link": "https://www.instagram.com/greens.su/"
+    }
+  ],
+  "contact": [
+    {
+      "class": "phone",
+      "text": "+371 29263608"
+    },
+    {
+      "class": "adress",
+      "text": "Adrese: Ganību dambis 24D-413, Rīga, Latvija"
+    },
+    {
+      "class": "company",
+      "text": "ARCONA SIA, greenslv@inbox.lv"
+    },
+    {
+      "class": "reg_number",
+      "text": "Reg. number: 40103309655"
+    },
+    {
+      "class": "copyright",
+      "text": "Copyright"
+    }
+  ],
+  "optionList": [
+    {
+      "text": "Русский",
+      "value": "ru"
+    },
+    {
+      "text": "English",
+      "value": "en"
+    },
+    {
+      "text": "Latviešu",
+      "value": "lv"
+    }
+  ]
+}

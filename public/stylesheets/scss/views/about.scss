@@ -1,0 +1,191 @@
+section.present-about {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  height: 800px;
+  background: url("/assets/about-bg.jpg") center / cover no-repeat;
+  
+  h2 {
+    @extend .p-5, .mx-5;
+    font: bold 3rem / 3rem Arial;
+    color: #fff;
+    background-color: rgba(24, 93, 16, 0.37);
+    text-align: center;
+  }
+}
+
+section.company-desc {
+  @extend .py-5;
+
+  article.motion {
+    @extend .mx-5, .my-5;;
+    display: flex;
+    justify-content: space-around;
+    
+    div {
+      @extend .mx-3;
+      text-align: center;
+      flex: 1 1 20%;
+      
+      img {
+        width: 100%;
+        height: 200px;
+        border-radius: 5px;
+      }
+
+      h2 {
+        @extend .mt-3;
+        font: bold 2rem / 2rem Arial;
+        color: #85a07b;
+      }
+    }
+  }
+  
+  article.description {
+    @extend .m-5;
+    display: flex;
+
+    .text {
+      flex: 1 1 60%;
+      color: #073f00;
+      text-align: center;
+
+      p {
+        @extend .px-5, .mt-4;
+        font: 400 1.2rem / 1.6rem sans-serif;
+        text-align: left;
+        text-indent: 2rem;
+      }
+    }
+
+    .images {
+      flex: 1 1 40%;
+      img {
+        @extend .m-3;
+        width: calc(100% - 40px);
+        height: calc(350px - 40px);
+        border-radius: 5px;
+      }
+    }
+  }
+
+  article.quality {
+    @extend .px-5;
+    
+    h2 {
+      @extend .m-4;
+      font: bold 2.2rem / 2.2rem Arial;
+      color: #303030;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    
+    p {
+      @extend .m-4;
+      font: 400 1.5rem / 1.5rem Arial;
+      color: #474747;
+      text-align: center;
+    }
+    
+    div.organisation-block {
+      @extend .py-5;
+      display: flex;
+      flex-wrap: wrap;
+      
+      & > div {
+        flex: 1 1 25%;
+        text-align: center;
+
+        a {
+          display: block;
+          height: calc(100% - 1.2rem);
+        }
+
+        h3 {
+          font: 400 1.2rem / 1.2rem sans-serif;
+          color: #474747;
+        }
+      }
+    }
+  }
+  
+}
+
+@media screen and (max-width: $width-MX - 1) {
+
+  section.company-desc {
+  
+    article.motion {
+      flex-wrap: wrap;
+
+      div {
+        margin-bottom: 30px;
+        flex: 1 1 45%;
+      }
+    }
+
+    article.description {
+
+      div.images {
+        display: none;
+      }
+    }
+    article.quality {
+      
+      div.organisation-block {
+        flex-wrap: wrap;
+
+        div.block-item {
+          margin-bottom: 30px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: $width-SX) {
+
+  section.present-about {
+
+    h2 {
+      margin: 0;
+      
+      font: bold 2.5rem / 2.5rem Arial;
+    }
+  }
+
+  section.company-desc {
+
+    article.motion {
+      display: none;
+    }
+  
+    article.description {
+      margin: 10px 0;
+      
+      div.text {
+  
+        p {
+          padding: 0 10px;
+          text-align: center;
+          font: 400 1.4rem / 2rem sans-serif;
+        }
+      }
+    }
+  
+    article.quality {
+      padding: 10px;
+
+      h2 {
+        padding: 10px;
+        color: #474747;
+        font: bold 2rem / 2rem 'Raleway-Regular';
+      }
+      
+      p {
+        display: none;
+      }
+      
+    }
+  }
+}

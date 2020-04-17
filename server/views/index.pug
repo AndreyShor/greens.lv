@@ -1,0 +1,83 @@
+extends layout.pug
+
+block script
+  script(src="/bootstrap/jquery.parallax.js")
+  script(defer src="/javascript/slider.js")
+  script.
+    $(document).ready(function () {
+      $('#parallax').parallax({
+        imageSrc: "/assets/clouds.jpg",
+        naturalHeight: 400,
+        zIndex: 0
+      })
+    });
+
+block content
+  section.slider
+
+    ul.images#images
+      each obj in slider
+        li.image-item(style="background-image: url(/assets/" + obj.image + ".jpg)")
+
+    ul.text#text
+      each obj in slider
+        li.text-item
+          article
+            h1 Greens
+            p #{obj.text}
+            ul.socials
+              each obj in socials
+                li
+                  a(href=obj.link class=obj.class)
+
+    ul.switcher#switcher
+      each value, index in slider
+        li(data-switch=index)
+
+  section.languageSwitch
+    select.languageSwitcher
+      each obj, index in optionList
+        option(
+          value=obj.value
+          disabled=(lang == obj.value) ? true : false
+          selected=(lang == obj.value) ? true : false
+        ) #{obj.text}
+        
+  section.description
+    each obj in description
+      article
+        img(src="/assets/" + obj.img, alt="Image")
+        div.text
+          h2 #{obj.headers}
+          p #{obj.text}
+
+  section.cards
+    each obj in cards
+      div.card
+        img(src= "/assets/" + obj.img alt='Card')
+        article
+          div.header
+            h2 #{obj.header}
+          div.text
+            p #{obj.text}
+          div.link
+            a(href=obj.link) #{text.more}
+
+  section.advant
+    article
+      h1 #{text.why}
+      each value, index in advantages
+        div.list
+          span= "0" + (index + 1)
+          p #{value}
+    div.images
+      img(src="/assets/glass-green-1.jpg", alt="Glass")
+      img(src="/assets/glass-green-2.jpg", alt="Glass")
+
+  section.present
+    div.description#parallax
+      h2 #{buy.header}
+      p #{buy.text}
+    div.product
+      img(src="/assets/cans.png", alt="Greens")
+      a(href="/buy" class="button") #{text.order}

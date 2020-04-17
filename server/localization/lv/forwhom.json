@@ -1,0 +1,37 @@
+{
+  "title": "Kam",
+  "flip": [
+    {
+      "front": "SPORTISTIEM",
+      "bgColor": "#072904",
+      "back": [
+        "Sportiski cilvēki gūs jaunus sasniegumus.",
+        "Sportisti, no profesionāļiem līdz amatieriem, atklās spēcīgu preparātu, kas palīdzēs atbrīvoties no liekā svara un veidot skaistu, veselīgu ķermeni."
+      ]
+    },
+    {
+      "front": "UZŅĒMĒJIEM",
+      "bgColor": "#63A0AF",
+      "back": [
+        "Uzņēmēji",
+        "Katrs veiksmīgs uzņēmējs atklās sev Greens kā brīnumainu eliksīru, kas pasargās to no stresa un sniegs papildus enerģiju turpmākai izaugsmei."
+      ]
+    },
+    {
+      "front": "GARĪGIEM CILVĒKIEM",
+      "bgColor": "#BC8027",
+      "back": [
+        "GARĪGIEM CILVĒKIEM",
+        "Greens - tas nav tikai produkts, tā ir vesela tādu cilvēku kustība, kuri savu personību vēlas padarīt vienotu un spēcīgu, daudzpusīgi un kvalitatīvi attīstītu, bet dzīvi - harmonisku, spilgtu, piesātinātu, pilnu ar pozitīvām emocijām un laimīgiem notikumiem."
+      ]
+    },
+    {
+      "front": "VECĀKĀS PAAUDZES CILVĒKIEM",
+      "bgColor": "#B65FBD",
+      "back": [
+        "Vecākā gadagājuma cilvēki atklās jaunu savas dzīves posmu. ",
+        "Ar produktu Greens viņi iegūs unikālu formulu pret dažādām kaitēm, kas palīdzēs rast interesi un pozitīvu attieksmi pret dzīvi. Enerģijas krājuma papildināšana un tonusa paaugstināšana palīdzēs uzturēt aktīvu dzīvesveidu un izskatīties jaunākiem par saviem gadiem."
+      ]
+    }
+  ]
+}

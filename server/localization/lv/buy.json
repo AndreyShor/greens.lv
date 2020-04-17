@@ -1,0 +1,69 @@
+{
+  "title": "Nopirkt",
+  "currency": "€",
+  "buttonText": "Tālāk",
+  "checkbox_text": "Jūs pieņemat ",
+  "checkbox_link": " konfidencialitātes politiku un atgriešanās politika",
+
+  "delivery": {
+
+    "title": "Preču piegāde.",
+    "text": "Latvijas Republikas teritorijā preces tiek piegādātas bez maksas."
+  },
+
+  "productInfo": {
+    "header": "Preču daudzums",
+    "inputs": [
+      {
+        "name": "count",
+        "placeholder": "Preču daudzums"
+      },
+      {
+        "name": "promo",
+        "placeholder": "Promokods"
+      }
+    ]
+  },
+  "clientInfo": {
+    "header": "Informācija par klientu",
+    "inputs": [
+      {
+        "name": "name",
+        "placeholder": "Vārds"
+      },
+      {
+        "name": "family",
+        "placeholder": "Uzvārds"
+      },
+      {
+        "name": "email",
+        "placeholder": "E-mail"
+      },
+      {
+        "name": "number",
+        "placeholder": "Tālruņa numurs"
+      }
+    ]
+  },
+  "adressInfo": {
+    "header": "Piegādes adrese",
+    "inputs": [
+      {
+        "name": "city",
+        "placeholder": "Pilsēta"
+      },
+      {
+        "name": "street",
+        "placeholder": "Iela"
+      },
+      {
+        "name": "house",
+        "placeholder": "Māja, Dzīvoklis"
+      },
+      {
+        "name": "post",
+        "placeholder": "Pasta indekss"
+      }
+    ]
+  }
+}

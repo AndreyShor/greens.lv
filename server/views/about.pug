@@ -1,0 +1,31 @@
+extends layout.pug
+
+block content
+  section.present-about
+    h2 #{text.present}
+
+  section.company-desc
+    article.motion
+      each obj in graphPresent
+        div
+          img(src="/assets/" + obj.img, alt="Image")
+          h2= obj.text
+    
+    article.description
+      .text
+        img(src="/assets/partnerLogo.png", alt="Logo")
+        each text in iceco
+          p #{text}
+      .images
+        img(src="/assets/partner-1.jpg", alt="Image" width="400" height="400")
+        img(src="/assets/partner-2.jpg", alt="Image" width="400" height="400")
+
+    article.quality
+      h2 #{text.quality}
+      p #{text.qualityText}
+      div.organisation-block
+        each obj in organisationBlock
+          div.block-item
+            a(href=obj.link)
+              img(src="/assets/" + obj.logo, alt="Image")
+            h3 #{obj.name}

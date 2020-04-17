@@ -1,0 +1,69 @@
+{
+  "title": "Order Greens",
+  "currency": "€",
+  "buttonText": "Then",
+  "checkbox_text": "I accept",
+  "checkbox_link": "the privacy policy and rules.",
+  
+  "delivery": {
+
+    "title": "Delivery of goods.",
+    "text": "In the territory of the Republic of Latvia, goods are delivered free of charge."
+  },
+
+  "productInfo": {
+    "header": "Аmount",
+    "inputs": [
+      {
+        "name": "count",
+        "placeholder": "Аmount of goods"
+      },
+      {
+        "name": "promo",
+        "placeholder": "Promo code"
+      }
+    ]
+  },
+  "clientInfo": {
+    "header": "Customer information",
+    "inputs": [
+      {
+        "name": "name",
+        "placeholder": "Name"
+      },
+      {
+        "name": "family",
+        "placeholder": "Surname"
+      },
+      {
+        "name": "email",
+        "placeholder": "E-mail"
+      },
+      {
+        "name": "number",
+        "placeholder": "International phone numbers"
+      }
+    ]
+  },
+  "adressInfo": {
+    "header": "Delivery address",
+    "inputs": [
+      {
+        "name": "city",
+        "placeholder": "City"
+      },
+      {
+        "name": "street",
+        "placeholder": "Street"
+      },
+      {
+        "name": "house",
+        "placeholder": "Home, Apartment"
+      },
+      {
+        "name": "post",
+        "placeholder": "Postcode"
+      }
+    ]
+  }
+}

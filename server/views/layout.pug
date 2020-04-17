@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+html
+  head
+    title= title
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    meta(http-equiv='X-UA-Compatible', content='ie=edge')
+    link(type='text/css' href='/stylesheets/style.css' rel='stylesheet')
+    link(type='text/css' href='https://use.fontawesome.com/releases/v5.5.0/css/all.css' rel='stylesheet')
+    link(rel="stylesheet",type="text/css", href="/stylesheets/views/policy.scss")
+    script(src="/bootstrap/jquery.min.js")
+    script(src="/bootstrap/jquery.cookie.js")
+    script(src="/javascript/localization.js")
+    block script
+  body
+    header.header
+
+      a.logo(href="/")
+        img(src="/assets/logoHeader.png", alt="Logo")
+
+      nav.menu
+        ul.inline
+          each obj in links
+            li
+              a(href=obj.link class=(url === obj.link) ? "active-link" : false) #{obj.name}
+    
+    main.wrapper
+      block content
+
+    footer.footer
+
+      .contact
+        img(src="/assets/logoFooter.png", alt="logo")
+        each obj in contact
+          - if (obj.class == 'copyright') {
+            p(class=obj.class) &copy; #{obj.text + " " + new Date().getFullYear()} 
+          - } else {
+            p(class=obj.class) #{obj.text} 
+          - }
+
+      .aside
+
+        nav.menu
+          ul.inline
+            each obj in links_policy
+              li
+                a(href=obj.link) #{obj.name}
+
+        section.contacts
+          dev.VMlogo
+            img(src="/assets/VM_logo.png", alt="MasterVisa Card")
+          aside.socials
+            ul.inline
+              each obj in socials
+                li
+                  a(href=obj.link class=obj.class)
+
+
+          aside.language
+            select.languageSwitcher
+              each obj, index in optionList
+                option(
+                  value=obj.value
+                  disabled=(lang == obj.value) ? true : false
+                  selected=(lang == obj.value) ? true : false
+                ) #{obj.text}

@@ -1,0 +1,147 @@
+section.composition {
+  @extend .px-4;
+
+  & > h2 {
+    @extend .py-4;
+    color: #464646;
+    text-align: center;
+    font: 500 3em / 3rem Raleway-Regular;
+
+    &:first-letter {
+      color: #05aad3;
+      letter-spacing: 2px;
+      font: bold 3.2rem / 3rem Raleway-Regular;
+    }
+  }
+
+  & > article.columns {
+    @extend .py-4;
+    display: flex;
+    justify-content: space-between;
+
+    section {
+      flex: 1 1 auto;
+
+      div.product {
+        @extend .mb-3;
+        width: 100%;
+        cursor: default;
+        box-shadow: 0 0 1px #a8a8a8;
+        transition: box-shadow .8s ease;
+
+        &:hover {
+          box-shadow: 0 0 10px #a8a8a8;
+        }
+
+        img {
+          width: inherit;
+          border-radius: 3px;
+        }
+
+        h2 {
+          @extend .p-2;
+          font: 700 1.4rem Arial;
+          color: #333;
+        }
+
+        p {
+          @extend .p-2;
+          color: #333;
+          font: 400 1rem / 1.6rem Arial;
+        }
+      }
+    }
+
+    section.one {
+      @extend .mr-3;
+      flex-basis: 35%;
+    }
+
+    section.two {
+      @extend .mx-3;
+      flex-basis: 35%;
+    }
+
+    section.three {
+      @extend .ml-3;
+      flex-basis: 30%;
+
+      h3 {
+        color: #333;
+        font: 100 2.6rem Arial;
+      }
+
+      div.product-list {
+        @extend .mb-3;
+        color: #333;
+
+        h4 {
+          @extend .py-3;
+          color: #4ab53d;
+          font: normal 1rem monospace;
+        }
+
+        ul.list {
+          @extend .ml-3;
+          list-style-type: decimal;
+          list-style-position: unset;
+
+          li {
+            font: normal 1.2rem / 1.8rem Arial;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: $width-S) {
+
+  section.composition {
+    padding: 0;
+
+    & > h2 {
+      display: none;
+    }
+
+    & > article.columns {
+      padding-top: 0;
+      flex-wrap: wrap;
+      
+      section {
+        margin: 0 !important;
+
+        div.product {
+          box-shadow: none;
+
+          h2 {
+            font: 700 1.5rem / 1.5rem Arial;
+            text-align: center;
+          }
+  
+          p {
+            font: 400 1.2rem / 1.8rem Arial;
+          }
+        }
+      }
+
+      section.one {
+        flex-basis: calc(50% - 20px);
+        margin: 0 10px !important;
+      }
+      section.two {
+        flex-basis: calc(50% - 20px);
+        margin: 0 10px !important;
+      }
+      section.three {
+        padding: 20px;
+        flex-basis: 100%;
+
+        h3 {
+          text-align: center;
+          font: 500 2.5rem / 2.5rem Raleway-Regular;
+        }
+      }
+    }
+  }
+}

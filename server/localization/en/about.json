@@ -1,0 +1,76 @@
+{
+  "title": "About GREENS",
+  "text": {
+    "present": "About GREENS",
+    "quality": "Quality guarantees",
+    "qualityText": "The quality of GREENS is confirmed by a number of well-known international state and commercial organizations:",
+    "certificates": "Certificates",
+    "partner": "Our partners"
+  },
+  "graphPresent": [
+    {
+      "img": "motion-1.jpg",
+      "text": "HAPPINESS"
+    },
+    {
+      "img": "motion-2.jpg",
+      "text": "SPORT"
+    },
+    {
+      "img": "motion-3.jpg",
+      "text": "HEALTH"
+    },
+    {
+      "img": "motion-4.jpg",
+      "text": "SPIRIT"
+    }
+  ],
+  "iceco": [
+    "ARCONA is a company created with the aim of introducing into the everyday life of people who care about their own health and the health of their loved ones, innovativefood products made on the basis of the most modern biotechnologies and the developments of tomorrow.",
+    "We are convinced that “Good health is better than the greatest wealth!” ",
+    "Products offered by the company have no analogues in the world. At the same time, the products offered by the company are tested and established in the market of developed countries: USA, Japan, and China.",
+    "The company is focused on people seeking to be successful in our difficult times, giving them the opportunity to be active in life, regardless of the presence of adverse factors."
+  ],
+  "organisationBlock": [
+    {
+      "logo": "logo-1.jpg",
+      "name": "U.S. Department of Health & Human Services",
+      "link": "https://www.hhs.gov/"
+    },
+    {
+      "logo": "logo-2.jpg",
+      "name": "Quality Assurance International (QAI)",
+      "link": "http://www.qai-inc.com/"
+    },
+    {
+      "logo": "logo-3.jpg",
+      "name": "The Natural Product Association",
+      "link": "https://www.npanational.org/"
+    },
+    {
+      "logo": "logo-4.jpg",
+      "name": "NSP International",
+      "link": "http://www.nsf.org/"
+    },
+    {
+      "logo": "logo-5.jpg",
+      "name": "U.S. Department of Health & Human Services",
+      "link": "http://www.nyu.edu/"
+    },
+    {
+      "logo": "logo-6.jpg",
+      "name": "NFL Players Association",
+      "link": "https://www.nflpa.com/"
+    },
+    {
+      "logo": "logo-7.jpg",
+      "name": "LifeFor Balance",
+      "link": "#"
+    },
+    {
+      "logo": "logo-8.jpg",
+      "name": "BACTOLAC Pharmaceutical inc.",
+      "link": "http://bactolac.com/"
+    }
+  ]
+}

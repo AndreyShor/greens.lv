@@ -1,0 +1,88 @@
+{
+  "title": "Galvens",
+  "text": {
+    "more": "vairāk",
+    "why": "Kāpēc Greens",
+    "order": "Pasūtīt Greens" 
+  },
+  "slider": [
+    {
+      "image": "slide_1",
+      "text": "Jaunās paaudzes inovatīvs produkts"
+    },
+    {
+      "image": "slide_2",
+      "text": "Sportistiem" 
+    },
+    {
+      "image": "slide_3",
+      "text": "Par produktīviem uzņēmējiem"
+    },
+    {
+      "image": "slide_4",
+      "text": "Vecākiem un laimīgiem cilvēkiem"
+    },
+    {
+      "image": "slide_5", 
+      "text": "Veseliem un laimīgiem cilvēkiem"
+    }
+  ],
+  "description": [
+    {
+      "headers": "Par Greens",
+      "img": "about-1.jpg",
+      "text": "Greens ir pasaulē pirmais produkts, kas sastāv no 55 unikālām dabīgām sastāvdaļām. Visi pasaules augļi tika savākti vienā karotē un domāti jauniem cilvēkiem, kas vēlas \"uzlabot\" ne tikai savu garu, bet arī miesu."
+    },
+    {
+      "headers": "Ideāla dāvana",
+      "img": "about-2.jpg",
+      "text": "Greens - tā ir labākā dāvana jebkura vecuma un dzimuma cilvēkiem. Tas palīdzēs atveseļot un padarīt krāsaināku cilvēka dzīvi."
+    }
+  ],
+  "cards": [
+    {
+      "header": "Greens",
+      "img": "card-1.jpg",
+      "text": "Greens ar linsēklām - tas ir inovatīvs produkts, kas radīts ikvienam, kas vēlas saglabāt savu veselību mūsu sarežģītajā laikā.",
+      "link": "/"
+    }, {
+      "header": "Sastāvs",
+      "img": "card-2.jpg",
+      "text": "Greens –tas ir pasaulē pirmais produkts, kas sastāv no 55 unikālām dabīgām sastāvdaļām",
+      "link": "/composition"
+    }, {
+      "header": "Greens sastāvdaļu īpašības",
+      "img": "card-3.jpg",
+      "text": "Vidusmēra cilvēks 3 mēnešu laikā var zaudēt 2-5 kg, atbrīvojoties no toksīniem un citiem kaitīgiem uzkrājumiem organismā.",
+      "link": "/properties"
+    }, {
+      "header": "Kam tas ir paredzēts",
+      "img": "card-4.jpg",
+      "text": "Greens - tas nav tikai produkts, tā ir vesela tādu cilvēku kustība, kuri meklē attīstību. Tas palīdzēs atveseļot un padarīt krāsaināku cilvēka dzīvi.",
+      "link": "/for-whom"
+    }, {
+      "header": "Par uzņēmumu",
+      "img": "card-5.jpg",
+      "text": "ARCONA - uzņēmums, kas izveidots ar mērķi cilvēku, kas rūpējas par savu un savu tuvinieku veselību, ikdienas dzīvē ieviest inovatīvus pārtikas produktus, kas izgatavoti, balstoties uz modernākajām biotehnoloģijām un nākotnes izstrādēm.",
+      "link": "/about"    
+    }, {
+      "header": "Noformēt pasūtījumu",
+      "img": "card-6.jpg",
+      "text": "Pie mums strādā augstākās klases speciālisti, kas jums palīdzēs tikt skaidrībā ar pirkumu un veikt pasūtījumu",
+      "link": "/buy"       
+    }
+  ],
+  "advantages": [
+    "Unikāls produkts, kuram nav analogu tirgū.",
+    "Sastāv no 55 augiem un sastāvdaļām, kas ideāli papildina cita citu.",
+    "Jūs atbrīvojat sevi no simtiem vitamīnu un vitamīnu kompleksu pudelīšu meklējumiem un to iegādes.",
+    "Jūs ietaupāt naudas līdzekļus, jo, lai organismu nodrošinātu ar visām nepieciešamajām noderīgajām vielām, kas atrodas vienā Greens bundžiņā, jums būs vajadzīgi 10-15 dažāda veida vitamīnu iepakojumi no citiem ražotājiem.",
+    "Pilnībā sastāv no dabīgām, tīrām izejvielām.",
+    "Pilnībā izšķīst ūdenī, tam ir patīkama garša.",
+    "Galvenais - jūsu ķermenis būs jums pateicīgs! Palīdzi savam ķermenim, jo tas tā cenšas palīdzēt tev nodzīvot laimīgu un krāsainu dzīvi!"
+  ],
+  "buy": {
+    "header": "IEROBEŽOTA RAŽOŠANA",
+    "text": "Greens ir elitārs produkts, un tā daudzums ir ierobežots darbietilpīga ražošanas procesa dēļ. Radot Greens, tika savākti desmitiem augu un komponentu. Paspējiet palīdzēt sev un atveseļot savus tuviniekus jau tagad!"
+  }
+}

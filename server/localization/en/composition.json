@@ -1,0 +1,449 @@
+{
+    "title": "Product composition",
+    "text": {
+      "header":"Product composition Greens",
+      "components":"Greens components:"
+    },    
+      "columnOne": [
+    {
+      "img": "col-1-1.jpg",
+      "header": "Red Beet Root",
+      "text": "Ordinary garden beets, whose useful properties are known to everyone, turn out to be surprisingly useful foodstuffs endowed with medicinal properties. The red color of beets is due to the presence of betaine. Betaine reduces the content of toxic amino acids (homocysteine) in the body, leading to cardiovascular diseases."
+    },
+    {
+      "img": "col-1-2.jpg",
+      "header": "Amylase",
+      "text": "Amylase is a digestive enzyme glycosyl hydrolase, which is produced primarily in the pancreas, in small amounts in the salivary glands and many other organs, and causes the breakdown of starch into oligosaccharides. For health, the enzyme amylase is important. It participates in digestive processes. Blood amylase ranges from 20 to 100 units per liter of plasma."
+    },
+    {
+      "img": "col-1-3.jpg",
+      "header": "Acerola or Barbados Cherry",
+      "text": "Acerola or Barbados Cherry is well known to the inhabitants of the West Indies and the subtropics of America. When mature, these are small red berries with thin skin and a record concentration of ascorbic acid, which scientists from the University of Puerto Rico discovered in their composition in 1945. Fresh, as well as dried powder, doctors recommend their wards to use acerola during the winter cold toimmunity. Barbados cherry is present in large numbers on the Caribbean Islands, in the USA of California, Florida and Texas."
+    },
+    {
+      "img": "col-1-4.jpg",
+      "header": "Beta Glucan",
+      "text": "Nowadays, dietitians are increasingly advised to include oatmeal products in daily diet for correcting and maintaining weight. And oatmeal diets are recommended for effective weight loss. It has long been believed that oat products, rich in fiber, lead to weight loss."
+    },
+    {
+      "img": "col-1-5.jpg",
+      "header": "Broccoli",
+      "text": "Broccoli Cabbage belongs to the subspecies of Cauliflower. It is also an annual plant, and the same parts are consumed in it, but broccoli is much tastier and more nutritious than cauliflower. It has more vitamins - A, E, C, B, PP; minerals - calcium, potassium, iron, phosphorus, sodium, which is not in the Cauliflower."
+    },
+    {
+      "img": "col-1-6.jpg",
+      "header": "Brussels Sprouts",
+      "text": "Brussels sprouts contain carbohydrates, sugars, proteins, pectins, dietary fiber; vitamins A, C, E, group B; minerals - calcium, potassium, magnesium, sodium phosphorus, iron, iodine, cobalt, manganese, copper, molybdenum, fluorine, zinc. It has very few calories, so a vegetable can be very interesting for those who want to lose weight."
+    },
+    {
+      "img": "col-1-7.jpg",
+      "header": "Cabbage Kale",
+      "text": "The benefits of Kale for the human body at times exceeds the decorative capabilities of this variety of cabbage. According to the content of beneficial trace elements it can be called a leader among vegetables."
+    },
+    {
+      "img": "col-1-8.jpg",
+      "header": "Cranberry",
+      "text": "Cranberry is a vitamin C, benzoic acid, which is a natural preservative and does not allow the body to develop into the wrong cell mutations. Cranberries can help prevent various diseases, as well as speed up recovery, prevent skin aging processes, normalize high blood pressure, and help the body fight off germs that are especially important during the viral season."
+    },
+    {
+      "img": "col-1-9.jpg",
+      "header": "Cinnamon",
+      "text": "Due to its composition, cinnamon prevents the development of such terrible diseases as, for example, colon cancer. Fibers and calcium “bind” salts of bile acids, after which these substances harmful to the large intestine are removed from the body."
+    },
+    {
+      "img": "col-1-10.jpg",
+      "header": "L.Acidophilus",
+      "text": "Lactobacillus Acidophilic is a type of gram-positive anaerobic non-spore-forming bacteria belonging to the Lactobacillus genus (lat. Lactobacillus ). Also called lactobacillus acidophilus. They used to be called acidophilic sticks."
+    },
+    {
+      "img": "col-1-11.jpg",
+      "header": "Lecithin",
+      "text": "Lecithin is a prophylactic agent for diseases of the nervous system. Beneficial effect on mental abilities, strengthens memory. Lecithin reduces cholesterol in the blood."
+    },
+    {
+      "img": "col-1-12.jpg",
+      "header": "Raspberry",
+      "text": "Raspberries are a good source of natural antibiotics, which have antiseptic properties in the treatment of diseases of the upper respiratory tract and are an excellent preventive measure against colds. It contains folic acid, which improves blood circulation, cleans the bladder and kidneys. Due to the excellent composition of hematogenous trace elements (iron, copper and folic acid), raspberry is an remedy for anemia."
+    },
+    {
+      "img": "col-1-13.jpg",
+      "header": "Carrot",
+      "text": "Carrots are a real pantry of beneficial vitamins, micro and macro elements, and the antioxidants contained in it are capable of preventing the onset and development of malignant tumors. Vitamin A, which turns carotene into our body, is particularly powerful antioxidant, and is best absorbed when we drink carrot juice."
+    },
+    {
+      "img": "col-1-14.jpg",
+      "header": "Parsley",
+      "text": "The content of ascorbic acid (vitamin C), it is superior to many fruits and vegetables.100 g of young green parsley sprouts contain approximately two daily intakes of vitamin C. This is almost 4 times more than lemons. Parsley contains a large amount of carotene, and on this indicator is not inferior to carrots. It is important that 100 g of parsley contain two daily allowances of provitamin A."
+    },
+    {
+      "img": "col-1-15.jpg",
+      "header": "Protease",
+      "text": "Has anti-inflammatory, diuretic and immunomodulating effect; has fibrinolytic activity; accelerates lysis of toxic products of metabolism and necrotises tissues; improves hematoma and swelling resolution; normalises blood viscosity and microcirculation; improves supply of tissues with nutrients; breaks down fats."
+    },
+    {
+      "img": "col-1-16.jpg",
+      "header": "Rice bran",
+      "text": "Regular eating of Rice Bran helps to clear the human body from harmful compounds, which penetrate from the outer environment, or develop during life."
+    },
+    {
+      "img": "col-1-17.jpg",
+      "header": "Spirulina",
+      "text": "Spirulina has a special biochemical composition, thanks to which it can be used to normalize the physiological functions of the body and prevent various diseases. The beneficial properties of such unique algae help to increase the level of hemoglobin in the blood. For frequently ill people and children, spirulina is an indispensable drug. It not only accelerates the healing process, but also significantly reduces the risk of possible postoperative complications."
+    },
+    {
+      "img": "col-1-18.jpg",
+      "header": "Cauliflower",
+      "text": "Canadian researchers have proved that half a glass of cauliflower of a day reduces the risk of prostate cancer by half. It considerably reduces the risk of getting an oncological disease of the colon, urinary bladder, lungs, and also ovaries and breast in women."
+    },
+    {
+      "img": "col-1-19.jpg",
+      "header": "Spinach",
+      "text": "Spinach contains a large amount of iron and other trace elements, it is recommended in cases of anemia and beriberi, for the treatment of various neurotic conditions, diseases of the respiratory tract and lungs. In turn, potassium has a very beneficial effect on the cardiovascular system. Spinach is also rich in magnesium, folic acid, vitamins A and C."
+    },
+    {
+      "img": "col-1-20.jpg",
+      "header": "Green Tea Extract",
+      "text": "Caffeine (theine) is present in a bound state with tannides, a natural combination of caffeine with tannides ensures its safer and softer effect on the body, to a large extent neutralising side effects of the latter."
+    },
+    {
+      "img": "col-1-21.jpg",
+      "header": "Blueberry",
+      "text": "Researchers say that test results give reason to assume that blueberries, which are rich in antioxidants, regulate processes in the body contributing to optimisation of glucose levels in blood plasma, thus reducing the risk of cardiovascular diseases and diabetes."
+    }
+  ],
+  "columnTwo": [
+    {
+      "img": "col-2-1.jpg",
+      "header": "Papain",
+      "text": "Papain Enzyme was isolated from a tropical papaya fruit tree (Carica Papaya L.), from which he got his name. Papaya is a tall, palm-like tree, it bears great fruit, looks and tastes like a melon, so it is also called Melon. Papayas are grown in Thailand, India, Mexico, Brazil and in many other countries. But the tree became famous not only for its tasty fruits, but also for the fact that almost all of its parts contain an unusual substance - papain, belonging to the class of proteolytic enzymes."
+    },
+    {
+      "img": "col-2-2.jpg",
+      "header": "Lactobacillus bulgaricus",
+      "text": "Lactobacillus Bulgaricus is the only probiotic that is given the name of a certain people and geographical territory. It is the first microorganism selected by man thousands of years ago to change its evolution. Lactobacillus Bulgaricus is plant origin, it is isolated from green plants only in Bulgaria."
+    },
+    {
+      "img": "col-2-3.jpg",
+      "header": "Antioxidants",
+      "text": "Antioxidants - this word is widely known, although not everyone knows exactly what it is. It is worth remembering a little chemistry, and in general it will become clear that they are antioxidants, but the majority of our compatriots, having graduated from school and the institute, forget about this science forever, if they are not associated with it professionally. “Oxys ” means “sour”, but “ anti ” is “against”,and we all remember exactly about that - there are many words in our language with such prefixes. So the substances that slow down oxidation and inhibiting it, are called antioxidants."
+    },
+    {
+      "img": "col-2-4.jpg",
+      "header": "Barley Malt",
+      "text": "Barley Malt produced from dried young leaves of barley. Barley shoots are closer to vegetables than grains, hence the name Barleygrass. As it grows, the nutrient content of young grass is changing rapidly. The concentration of nutrients - vitamins,minerals, enzymes, amino acids and chlorophyll - is significantly reduced."
+    },
+    {
+      "img": "col-2-5.jpg",
+      "header": "Bifidobacteria",
+      "text": "Latin Bifidobacterium Bifidum is a type of gram-positive anaerobic bacteria belonging to the genus Bifidobacteria. Bifidobacterium Bifidum is also the international non-proprietary name (INN) of the drug"
+      
+    },
+    {
+      "img": "col-2-6.jpg",
+      "header": "Bromelain",
+      "text": "Bromelain is a protease - that is, a catalytic enzyme of natural origin, contained in the fruits of pineapple, kiwi, papaya and some other fruits. At the beginning of the twentieth century, bromelain was widely promoted as a great way to lose weight. Bromelain was thought to break down fat in large quantities.Manufacturers claimed that consuming 1 gram of bromelain burns 900 grams of body fat."
+    },
+    {
+      "img": "col-2-7.jpg",
+      "header": "Grapes",
+      "text": "Grapes contain substances important for human health - vitamins, minerals, fiber, and even proteins. They provide the grape with medicinal properties, due to which it can be used as a home remedy against many diseases."
+    },
+    {
+      "img": "col-2-8.jpg",
+      "header": "Quercetin",
+      "text": "Quercetin is a natural compound of the number of flavonoids, which is responsible for the color of some vegetables and fruits. In medicine, the antioxidant properties of this substance are of particular importance, its ability to resist free radicals damaging healthy cells. Quercetin is one of the most powerful antioxidants among flavonoids due to its molecular structure."
+    },
+    {
+      "img": "col-2-9.jpg",
+      "header": "Pine Bark",
+      "text": "Pine Bark an extract of the bark of a plant of the Pine family. As part of dietary supplements, pine bark is widely used as an anti-inflammatory, anti-scintillation, disinfectant, expectorant and diuretic. Pine essential oils have antibacterial properties and are useful for people suffering from cardiovascular diseases and tuberculosis."
+    },
+    {
+      "img": "col-2-10.jpg",
+      "header": "Laminaria",
+      "text": "Sea Kale or Laminaria with its specific taste has long been used to treat various diseases. Its composition is truly unique: amino acids, alginates, polyunsaturated fatty acids, vitamins, and trace elements. The most valuable element of kelp is iodine. It is known that it activates the function of the thyroid gland, normalizes the metabolism in the body and contributes to the breakdown of excess adipose tissue."
+    },
+    {
+      "img": "col-2-11.jpg",
+      "header": "Aloe Leaves",
+      "text": "Aloe contains more than 200 active substances, including vitamins, minerals, amino acids, fatty acids. People discovered the beneficial properties of aloe over 5000 years ago and used it to improve their health. Aloe has antibacterial action, reduces skin inflammation, heals wounds and promotes cell regeneration."
+    },
+    {
+      "img": "col-2-12.jpg",
+      "header": "Milk Thistle",
+      "text": "Milk thistle or Silybum marianum - the humanity knows about healing properties of this plant in case of liver diseases for 2000 years. At present, the following integral effects of silymarin have been established and well-studied: antioxidant, membrane stabilising, antitoxic, anti-inflammatory, anti-fibrotic, regenerative."
+    },
+    {
+      "img": "col-2-13.jpg",
+      "header": "Pectin",
+      "text": "The content of ascorbic acid (vitamin C), it is superior to many fruits and vegetables. 100 g of young green parsley sprouts contain approximately two daily intakes of vitamin C. This is almost 4 times more than lemons. Parsley contains a large amount of carotene, and on this indicator is not inferior to carrots. It is important that 100 g of parsley contain two daily allowances of provitamin A."
+    },
+    {
+      "img": "col-2-14.jpg",
+      "header": "Tomatoes",
+      "text": "Lycopene in tomatoes, which gives tomatoes a red color, has antioxidant and anticancer properties. Lycopene is also effective in reducing the risk of cardiovascular disease. Tomatoes contain fiber, which reduces cholesterol levels, regulates blood sugar levels. The risk of atherosclerosis is also reduced due to the presence of potassium and B vitamins in tomatoes."
+    },
+    {
+      "img": "col-2-15.jpg",
+      "header": "Resveratrol",
+      "text": "Medical practitioners from the Glasgow Biomedical Research Centre have proved that wine resveratrol is not only efficient, when used for a short-period of time to fight parasitic infections, but also when used for a long time it serves as the key building block of biological defences against appendicitis, peritonitis and sepsis."
+    },
+    {
+      "img": "col-2-16.jpg",
+      "header": "Plum",
+      "text": "Plums are easy to digest. Plums contribute to blood formation, relax the lower gastrointestinal tract and clear the stomach. Plums are effective, when treating diseases caused by excessive bile or too high internal fever. Plums can be eaten fresh or dried. Dried plums help from high body."
+    },
+    {
+      "img": "col-2-17.jpg",
+      "header": "Chlorella",
+      "text": "Due to high content of valuable amino acids and iron Chlorella is used by vegetarians, athletes as a nutritional supplement. Chlorella also is an effective means of clearing the body (clears blood, increases oxygen content in the blood)."
+    },
+    {
+      "img": "col-2-18.jpg",
+      "header": "Highlander Extract",
+      "text": "For the preparation of such a pharmaceutical agent as an Highlander Extract used rhizomes of this medicinal plant, which are cultivated in China. The rhizomes are first dried, then they are crushed thoroughly. The extract is considered an antioxidant,which can have a strong regenerating effect. Actively eliminates hair loss."
+    },
+    {
+      "img": "col-2-19.jpg",
+      "header": "Barley Malt",
+      "text": "Barley Malt is rich of group B vitamins. Vitamins B are necessary for the metabolism of carbohydrates, proteins and fats in food. They also help regulate appetite, improve eyesight and keep your skin healthy."
+    }
+  ],
+  "columnThree": [
+    {
+      "header": "Patented Blend GREENS",
+      "list": [
+        {
+          "name": "Barley Grass Powder",
+          "text": "a source of vitamins, trace elements and vegetable protein.Increases stamina, improves mood."
+        },
+        {
+          "name": "Chlorella",
+          "text": "(crushed walls of cells of Japanese green algae) helps purify the blood and saturate it with oxygen, improves brain activity."
+        },
+        {
+          "name": "Hawaiian Spirulina",
+          "text": "rich in unsaturated fatty acids, especially linoleic and y-linolenic. Increases the body's endurance to physical exertion, protects against damaging environmental factors, and reduces the risk of developing oncological and allergic diseases. Beneficial effect on the work of the heart and blood vessels, reduces the level of cholesterol in the blood, controls the proper formation of cells and the transmission of nerve impulses."
+        },
+        {
+          "name": "Carrot powder",
+          "text": "a source of vitamins and trace elements, especially carotene, improves eyesight."
+        },
+        {
+          "name": "Broccoli powder",
+          "text": "resists the development of cancer, improves the functioning of the heart and blood vessels, the digestive tract, increases the body's sensitivity to stress, prevents the development of atherosclerosis, and fights free radicals."
+        },
+        {
+          "name": "Cauliflower powder",
+          "text": "a source of vitamins and microelements, especially potassium, which improves the functioning of the heart and blood vessels."
+        },
+        {
+          "name": "Spinach powder",
+          "text": "a source of vitamins, trace elements, vegetable protein, fiber, saturated and unsaturated fatty acids. Removes toxins, normalizes metabolism, energizes."
+        },
+        {
+          "name": "Parsley powder",
+          "text": "a source of vitamins A, B and C, calcium and iron. It fights viruses and microbes, improves metabolism, stimulates immunity, increases potency, normalizes blood formation, and has anti-edema effect."
+        },
+        {
+          "name": "Cabbage powder",
+          "text": "a source of fiber, many vitamins and microelements. It has antiulcer properties."
+        }
+      ]
+    },
+    {
+      "header": "Patented special blend",
+      "list": [
+        {
+          "name": "Carrot root powder",
+          "text": "improves the condition of the skin and mucous membranes."
+        },
+        {
+          "name": "Green tea extract",
+          "text": "refined from caffeine. Strengthens the immune system, improves the functioning of the heart and blood vessels. Contains the L thiamine, which is responsible for memory, concentration and good mood."
+        },
+        {
+          "name": "Blueberry powder",
+          "text": "a source of vitamins C, B and pantothenic acid. It improves digestion and blood composition, improves visual acuity, especially twilight. Takes off eye fatigue after working at a computer."
+        },
+        {
+          "name": "Plum powder",
+          "text": "improves metabolism, the work of the digestive tract. Is a source of potassium - a positive effect on the potency, the work of smooth muscles, blood vessels and the heart. Contains a large amount of vitamin E - a powerful antioxidant that prevents aging and damage to all cells of the body."
+        },
+        {
+          "name": "Grape seed extract",
+          "text": "contains a large amount of antioxidants, actively fights aging of the skin and resists cancer."
+        },
+        {
+          "name": "Cranberry",
+          "text": "inhibits the growth of many bacteria due to active substances - tannins. Contains vitamins and trace elements that contribute to the proper functioning of the heart and blood vessels."
+        },
+        {
+          "name": "Raspberry",
+          "text": "along with vitamins and trace elements it contains catechins and pectin, increases resistance to stress and is an excellent antioxidant, preventing  aging."
+        },
+        {
+          "name": "Cherry",
+          "text": "a source of iron. Improves blood formation, optimizes blood composition."
+        },
+        {
+          "name": "Pine bark extract",
+          "text": "an excellent antioxidant, strengthens the walls of blood vessels, improves brain activity, and contributes to the development of long-term memory."
+        },
+        {
+          "name": "Tomatoes",
+          "text": "is rich in phytoncide and lycopene. It has an antidepressant effect, fights against viruses and bacteria. Improves digestion."
+        },
+        {
+          "name": "Brussels sprouts",
+          "text": "a storehouse of vitamins, minerals and vegetable protein. Stimulates immunity, improves blood flow, and promotes healing of wounds. Removes toxins from the body and reduces high cholesterol."
+        }
+      ]
+    },
+    {
+      "header": "Fiber mixture",
+      "list": [
+        {
+          "name": "Water soluble oat bran fiber (oat beta glucans)",
+          "text": "Optimize the movement of food in the intestines, improve the absorption of nutrients, and reduce the risk of developing heart and vascular diseases."
+        },
+        {
+          "name": "Apple fibers (pectin)",
+          "text": "cleanse the intestines, eliminating undigested food pieces, neutralize the effect of toxic substances."
+        },
+        {
+          "name": "Brown rice bran",
+          "text": "a source of fiber, vitamins and minerals (magnesium, phosphorus, vitamin B6, nicotinic acid, zinc and iron). They clean the walls of blood vessels from atherosclerotic plaques, normalize the level of blood pressure, and  protect the heart from overloads."
+        }
+      ]
+    },
+    {
+      "header": "Enzyme mixture ",
+      "list": [
+        {
+          "name": "Bromelin extract",
+          "text": "provides a complete breakdown of proteins, which prevents the processes of decay in the intestine and saturates the body with the necessary amino acids."
+        },
+        {
+          "name": "Papain",
+          "text": "an enzyme that breaks down proteins and carbohydrates, promotes proper digestion and prevents the deposition of excess fat."
+        },
+        {
+          "name": "Protease",
+          "text": "an enzyme that promotes the complete breakdown of proteins, which prevents acidification of the body, promotes good immunity and rapid healing of lesions."
+        },
+        {
+          "name": "Amylase",
+          "text": "is an enzyme that turns complex carbohydrates into simple ones. Improves the pancreas, prevents the development of type II diabetes."
+        },
+        {
+          "name": "Lipase",
+          "text": "an enzyme that breaks down fats, promotes their complete digestion and prevents fatty deposits in tissues."
+        },
+        {
+          "name": "Cellulose",
+          "text": "an enzyme that breaks down cellulose, contributing to proper intestinal motility."
+        },
+        {
+          "name": "Lactase",
+          "text": "an enzyme that promotes the complete breakdown of dairy products (products containing lactose)."
+        }
+      ]
+    },
+    {
+      "header": "Probiotic mixture",
+      "list": [
+        {
+          "name": "L.Acidophuilus",
+          "text": "representatives of the normal human microflora. Normalize digestion, increase immunity."
+        },
+        {
+          "name": "Streptococcus thermophilus",
+          "text": "is part of a number of useful lactic acid drinks.Normalizes digestion, improves immunity."
+        },
+        {
+          "name": "Bifidobacteria",
+          "text": "representatives of the normal microflora of the human intestine. Normalize digestion, increase immunity."
+        },
+        {
+          "name": "Bacillus brevis",
+          "text": "able to inhibit the growth of pathogenic bacteria and fungi in the human intestine."
+        },
+        {
+          "name": "Lactobacillus Bulgaricus",
+          "text": "is a part of real kefir. Normalizes digestion, improves immunity."
+        }
+      ]
+    },
+    {
+      "header": "Antioxidant mixture",
+      "list": [
+        {
+          "name": "Extract of the mountaineer spiky",
+          "text": "it has a powerful antioxidant effect, increases the body's defenses, fights against bacteria, viruses and other damaging factors."
+        },
+        {
+          "name": "Barbados cherry powder",
+          "text": "a champion in vitamin C content. Enhances immunity, fights signs of aging, and improves blood composition."
+        },
+        {
+          "name": "Concorde grape powder",
+          "text": "contains beneficial carbohydrates, fiber, pectin, aromatic and tannins, vitamins and trace elements. Quickly restores strength, improves oxygen supply to tissues, increases stamina and protects against harmful environmental factors."
+        }
+      ]
+    },
+    {
+      "header": "Individual components",
+      "list": [
+        {
+          "name": "Lecithin",
+          "text": "(from natural soybean, non-GMO) has a beneficial effect on the nervous system, improves mental processes and the ability to perceive new material, is strong antioxidants."
+        },
+        {
+          "name": "Flax Seed",
+          "text": "a source of vitamins and trace elements, including selenium, which has a powerful antioxidant effect. Contains Omega-3 (an indispensable polyunsaturated amino acid that improves brain function) and a mixture of ligands that fight bacteria and viruses."
+        },
+        {
+          "name": "Barley Malt",
+          "text": "rich in vitamins of group B and microelements. Improves the function of the biliary system, contributes to better digestion of food, tones the veins, strengthens strength and endurance, helps to cope with fatigue."
+        },
+        {
+          "name": "Resveratrol",
+          "text": "a substance secreted from certain plants. Resists cancer, fights against viral, bacterial, fungal infections, cleans the intestines. Increases the life of a person."
+        },
+        {
+          "name": "Quercetin",
+          "text": "obtained from some plants. It successfully resists allergic diseases, boosts immunity, and restores the energy balance of the body."
+        },
+        {
+          "name": "Milk Thistle Seed Extract",
+          "text": "contains 80% silymarin, which has a beneficial effect on the human liver, helps to eliminate toxins, stabilizes cell membranes and improves overall metabolic processes."
+        },
+        {
+          "name": "Red Beet Root",
+          "text": "improves blood composition, due to which it has a general beneficial effect on the body."
+        },
+        {
+          "name": "Cinnamon Powder",
+          "text": "improves the digestive tract and nervous system, tones, has an antiseptic effect, helps muscles cope with physical exertion."
+        },
+        {
+          "name": "Aloe Leaf Powder",
+          "text": "has a bactericidal and antiviral effect, boosts immunity and pain sensitivity threshold, contributes to resist stress and increases physical endurance, improves sleep."
+        },
+        {
+          "name": "Extract of Roots of Ginger yellow",
+          "text": "improves the potency and brain function, boosts immunity, the ability to resist viral infections and colds. Normalizes metabolism and blood circulation."
+        },
+        {
+          "name": "Atlantic Laminaria Powder",
+          "text": "a source of vitamins and trace elements, especially iodine. Contains mannitol with anti-edematous properties. Improves the digestive tract, cleanses the body of toxins."
+        },
+        {
+          "name": "Licorice Root Extract",
+          "text": "gently optimizes hormonal metabolism, improves immunity and resistance to stress."
+        }
+      ]
+    }
+  ]
+}

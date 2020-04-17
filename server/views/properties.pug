@@ -1,0 +1,45 @@
+extends layout.pug
+
+block script
+  script.
+    $(document).ready(function () {
+
+      jQuery.expr.filters.checkVisible = function(elem) {
+        var rect = elem.getBoundingClientRect();
+        var viewHeight = Math.max(document.documentElement.clientHeight, window.innerHeight);
+
+        return !(rect.bottom < 0 || rect.top - viewHeight >= 0);
+      };
+
+      let elements = $.merge($('div.card'), $('section.present-block > h2, section.present-block > p'));
+
+      elements.each(function (index, elem) {
+        $(elem).css({
+          'opacity': '0'
+        });
+      });
+
+      $(window).on('scroll', function () {
+
+        elements.each(function (index, elem) {
+
+          if ($(elem).is(':checkVisible')) {
+            $(elem).animate({opacity: 1}, 1000);
+          }
+        });
+      });
+    });
+
+block content
+
+  section.present-block
+   h2 #{present.header}
+   p #{present.text}
+
+  section.effect-cards
+    each obj in effects
+      div.card
+        img(src="/assets/" + obj.img, alt="Image")
+        .info
+          h2 #{obj.header}
+          p #{obj.desc}

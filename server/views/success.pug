@@ -1,0 +1,49 @@
+extends layout.pug
+
+block content
+  section.payment
+
+    div.status
+      h2 #{orderStatus}
+
+    div.personal
+      table
+        caption #{personal.header}
+        tr
+          td #{personal.table[0]}
+          td #{p_firstname}
+        tr
+          td #{personal.table[1]}
+          td #{p_lastname}
+        tr
+          td #{personal.table[2]}
+          td #{p_email}
+          
+    div.address
+      table
+        caption #{address.header}
+        tr
+          td #{address.table[0]}
+          td #{p_city}
+        tr
+          td #{address.table[1]}
+          td #{p_street}
+        tr
+          td #{address.table[2]}
+          td #{p_zip}
+
+    div.order
+      table
+        caption #{order.header}
+        tr
+          td #{order.table[0]}
+          td #{orderid}
+        tr
+          td #{order.table[1]}
+          td #{(amount / 100 / 150) || 1} шт.
+        tr
+          td #{order.table[2]}
+          td #{isNaN((amount / 100).toFixed(2)) ? 0 : (amount / 100).toFixed(2)} €
+        tr
+          td #{order.table[3]}
+          td #{status}

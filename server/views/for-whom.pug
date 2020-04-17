@@ -1,0 +1,17 @@
+extends layout.pug
+
+block script
+  script(defer src="/javascript/flip.js")
+
+block content
+  section.cards-info#flip
+    each obj, index in flip
+      article.flip-container
+
+        div.flipper
+          div.front(style="background-image: url('/assets/cInfo-" + (index + 1) + ".jpg')")
+            h2 #{obj.front}
+
+          div.back(style="background-color:" + obj.bgColor)
+            h2 #{obj.back[0]}
+            p #{obj.back[1]}

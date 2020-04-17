@@ -1,0 +1,40 @@
+extends layout.pug
+
+block script
+  script(defer src="/javascript/form.js")
+
+block content
+
+  section.delivery
+    h1 #{delivery.title}
+    .text #{delivery.text}
+
+  section.buy-form
+
+    form#payment(action="/buy", method="post")
+
+      div.productInfo
+        h2 #{productInfo.header}
+        div.inputs
+          each input in productInfo.inputs
+            input(type=input.type name=input.name placeholder=input.placeholder min="1")
+
+      div.clientInfo
+        h2 #{clientInfo.header}
+        div.inputs
+          each input in clientInfo.inputs
+            input(type="text" name=input.name placeholder=input.placeholder)
+  
+      div.adressInfo
+        h2 #{adressInfo.header}
+        div.inputs
+          each input in adressInfo.inputs
+              input(type="text" name=input.name placeholder=input.placeholder)
+        .checbox
+          .block
+            input(type="checkbox" class="option-input checkbox", id="checkbox")
+            label(for="checkbox" class="check_text")
+              p #{checkbox_text}&nbsp
+            a(for="checkbox" href="/policy" class="check_link") #{checkbox_link}
+
+      button#send(type="submit") #{buttonText}

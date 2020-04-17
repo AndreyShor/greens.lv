@@ -1,0 +1,33 @@
+{
+  "defaults": {
+    "store": {
+      "module": "greenlock-store-fs"
+    },
+    "challenges": {
+      "http-01": {
+        "module": "acme-http-01-standalone"
+      }
+    },
+    "renewOffset": "-45d",
+    "renewStagger": "3d",
+    "accountKeyType": "RSA-2048",
+    "serverKeyType": "RSA-2048",
+    "subscriberEmail": "andrejs232@gmail.com"
+  },
+  "sites": [
+    {
+      "subject": "greens.lv",
+      "altnames": [
+        "greens.lv"
+      ],
+      "renewAt": 1590716758607
+    },
+    {
+      "subject": "www.greens.lv",
+      "altnames": [
+        "www.greens.lv"
+      ],
+      "renewAt": 1587210301932
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "For whom",
+  "flip": [
+    {
+      "front": "SPORTSMEN",
+      "bgColor": "#072904",
+      "back": [
+        "Athletes",
+        "Athletes, from professionals to amateurs, will discover a powerful drug that will helpyou lose weight and build a beautiful, healthy body."
+      ]
+    },
+    {
+      "front": "BUSINESSMEN",
+      "bgColor": "#63A0AF",
+      "back": [
+        "Businessmen people",
+        "Every successful businessman will find for himself in GREENS a wonderful elixir that will save him from stress and provide additional energy for development."
+      ]
+    },
+    {
+      "front": "SPIRITUAL PEOPLE",
+      "bgColor": "#BC8027",
+      "back": [
+        "Spiritual people",
+        "GREENS is not just a product, it is a whole movement of people who want to make their personality holistic and strong, developed in a versatile and high-quality, and life is harmonious, vibrant, rich, filled with positive emotions and happy events."
+      ]
+    },
+    {
+      "front": "HIGHER GENERATION PEOPLE",
+      "bgColor": "#B65FBD",
+      "back": [
+        "Older people will discover a new milestone in life.",
+        "In the GREENS product, they will receive a unique formula from various ailments that will help find interest and a positive attitude towards life. Replenishing energy and toning will help to keep an active lifestyle and look younger than their years."
+      ]
+    }
+  ]
+}

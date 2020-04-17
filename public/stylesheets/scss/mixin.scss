@@ -1,0 +1,59 @@
+@for $i from 1 through 5 {
+  .m-#{$i} {
+    margin: nth($margin-list, $i);
+  }
+  .p-#{$i} {
+    padding: nth($margin-list, $i);
+  }
+
+  @each $selector, $prop in (t:top, b:bottom, l:left, r:right) {
+    .m#{$selector}-#{$i} {
+      margin-#{$prop}: nth($margin-list, $i);
+    }
+    .p#{$selector}-#{$i} {
+      padding-#{$prop}: nth($margin-list, $i);
+    }
+  }
+  
+  @each $selector in (x, y) {
+    @if $selector == x {
+      .m#{$selector}-#{$i} {
+        margin-left: nth($margin-list, $i);
+        margin-right: nth($margin-list, $i);
+      }
+      .p#{$selector}-#{$i} {
+        padding-left: nth($margin-list, $i);
+        padding-right: nth($margin-list, $i);
+      }
+    } @else if $selector == y {
+      .m#{$selector}-#{$i} {
+        margin-top: nth($margin-list, $i);
+        margin-bottom: nth($margin-list, $i); 
+      }
+      .p#{$selector}-#{$i} {
+        padding-top: nth($margin-list, $i);
+        padding-bottom: nth($margin-list, $i); 
+      }
+    }
+  }
+
+}
+
+@mixin font-face($name, $source) {
+  @font-face {
+    font-family: "#{$name}";
+    src: url(#{$source}.ttf);
+  }
+}
+
+@mixin input-placeholder($color) {
+  input::-webkit-input-placeholder {opacity: 1; transition: opacity 0.3s ease; color: $color;}
+  input::-moz-placeholder          {opacity: 1; transition: opacity 0.3s ease; color: $color;}
+  input:-moz-placeholder           {opacity: 1; transition: opacity 0.3s ease; color: $color;}
+  input:-ms-input-placeholder      {opacity: 1; transition: opacity 0.3s ease; color: $color;}
+
+  input:focus::-webkit-input-placeholder {opacity: 0; transition: opacity 0.3s ease;}
+  input:focus::-moz-placeholder          {opacity: 0; transition: opacity 0.3s ease;}
+  input:focus:-moz-placeholder           {opacity: 0; transition: opacity 0.3s ease;}
+  input:focus:-ms-input-placeholder      {opacity: 0; transition: opacity 0.3s ease;}
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Properties of GREENS Components",
+  "present": {
+    "header": "Properties of GREENS Components",
+    "text": "You will be amazed"
+  },
+  "effects": [
+    {
+      "img": "prop-1.jpg",
+      "header": "Helps lower blood cholesterol.",
+      "desc": "Hawaiian spirulina included in GREENS has a beneficial effect on the functioning of the heart and blood vessels, helps reduce blood cholesterol levels, and controls the proper formation of cells and the transmission of nerve impulses."
+    },
+    {
+      "img": "prop-2.jpg",
+      "header": "Increases the body's endurance to physical exertion.",
+      "desc": "Included in GREENS is powdered barley grass juice: a source of vitamins, trace elements and vegetable protein. Increases stamina, improves mood."
+    },
+    {
+      "img": "prop-3.jpg",
+      "header": "Stimulates the eye imprint.",
+      "desc": "Included with GREENS is blueberry powder - a source of vitamins C, B, and pantothenic acid. It improves digestion and blood composition, improves visual acuity, especially twilight, relieves eye fatigue after working at a computer."
+    },
+    {
+      "img": "prop-4.jpg",
+      "header": "Promotes the removal of toxins, normalization of metabolism.",
+      "desc": "Spinach powder included with the composition of GREENS contributes to the elimination of toxins, normalization of metabolism, energizing. It is a source of vitamins, microelements, vegetable protein, and fiber, saturated and unsaturated fatty acids."
+    },
+    {
+      "img": "prop-5.jpg",
+      "header": "It has an antidepressant effect.",
+      "desc": "Included with the composition of GREENS tomatoes is rich in phytoncides and lycopene. It has an antidepressant effect, fights against viruses and bacteria. Improves digestion."
+    },
+    {
+      "img": "prop-6.jpg",
+      "header": "Known for the ability to stimulate the immune system, to increase the potency.",
+      "desc": "Included with the composition of GREENS parsley powder is known for its ability to stimulate immunity, help to increase potency and normalize blood formation."
+    },
+    {
+      "img": "prop-7.jpg",
+      "header": "Helps reduce the body's sensitivity to stress.",
+      "desc": "The broccoli powder incorporated with the composition of GREENS helps reduce the body's sensitivity to stress, prevents the development of atherosclerosis, and fights free radicals."
+    },
+    {
+      "img": "prop-8.jpg",
+      "header": "Improves ability to withstand viral infections and catarrhal diseases.",
+      "desc": "Included with the composition of GREENS extract of ginger yellow improves brain function, enhances immunity, the ability to resist viral infections and colds. Normalizes metabolism and blood circulation."
+    },
+    {
+      "img": "prop-9.jpg",
+      "header": "Softly optimizes hormonal metabolism.",
+      "desc": "Licorice root extract included with GREENS composition gently optimizes hormonal metabolism, boosts immunity and resistance to stress."
+    },
+    {
+      "img": "prop-10.jpg",
+      "header": "Powerful antioxidant.",
+      "desc": "Included with the composition of GREENS powder from plum improves metabolism, the work of the digestive tract. Contains a large amount of vitamin E - a powerful antioxidant that prevents aging and damage to all cells of the body."
+    },
+    {
+      "img": "prop-11.jpg",
+      "header": "It prevents the development of type II diabetes.",
+      "desc": "Amylase included in GREENS is an enzyme that turns complex carbohydrates into simple ones. Improves the pancreas, prevents the development of type II diabetes."
+    },
+    {
+      "img": "prop-12.jpg",
+      "header": "It prevents the deposition of excess fat.",
+      "desc": "Included with GREENS is papain, an enzyme that breaks down proteins and carbohydrates, promotes proper digestion and prevents the accumulation of excess fat."
+    }
+  ]
+}

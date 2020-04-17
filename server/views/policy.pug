@@ -1,0 +1,86 @@
+extends layout.pug
+
+
+block content
+    section.policy
+        div.policyT.intro
+             h2 #{policy_title.title_1}
+        each obj in policy_sec_1
+            article
+                div.text
+                p #{obj.text}
+
+        div.policyT
+             h2 #{policy_title.title_2}
+        each obj in policy_sec_2
+            article
+                div.text
+                p #{obj.text}
+
+        div.policyT
+             h2 #{policy_title.title_3}
+        each obj in policy_sec_3
+            article
+                div.text
+                p #{obj.text}
+        
+        div.policyT
+             h2 #{policy_title.title_4}
+        each obj in policy_sec_4
+            article
+                div.text
+                p #{obj.text}
+        
+        div.policyT
+             h2 #{policy_title.title_5}
+        each obj in policy_sec_5
+            article
+                div.text
+                p #{obj.text}
+
+        div.policyT
+             h2 #{policy_title.title_6}
+        each obj in policy_sec_6
+            article
+                div.text
+                p #{obj.text}
+
+        div.policyT
+             h2 #{policy_title.title_7}
+        each obj in policy_sec_7
+            article
+                div.text
+                p #{obj.text}
+
+        div.policyT
+             h2 #{policy_title.title_8}
+        each obj in policy_sec_8
+            article
+                div.text
+                p #{obj.text}
+        
+        div.policyT
+             h2 #{policy_title.title_9}
+        div.botton_part
+            each obj in policy_sec_9
+                article
+                    div.text
+                    p #{obj.text}
+
+        div.policyT.intro
+             h2.end #{policy_title.title_10}
+        div.botton_part
+            each obj in policy_sec_10
+                article
+                    div.text
+                    p #{obj.text}
+        
+        div.policyT.intro
+             h2.end #{policy_title.title_11}
+        div.botton_part
+            each obj in policy_sec_11
+                article
+                    div.text
+                    p #{obj.text}
+
+        

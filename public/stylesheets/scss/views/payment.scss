@@ -1,0 +1,89 @@
+section.payment {
+  @extend .p-3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  div.status {
+    @extend .py-2, .mb-4;
+    background: linear-gradient(to right, #008000, #009e00, #00ce00);
+    border-radius: 5px;
+    flex: 1 1 100%;
+    box-shadow: 0 0 3px #363636;
+    width: 80%;
+
+    &.error {
+      background: linear-gradient(to right, #800000, #9e0000, #ce0000)
+    }
+
+    h2 {
+      text-align: center;
+      font: bold 2.2rem / 2.2rem 'Raleway-Regular';
+      color: #e7e7e7;
+      letter-spacing: 1px;
+    }
+  }
+
+  div.personal, div.address, div.order {
+    @extend .my-3;
+    flex: 1 1 100%;
+    width: 80%;
+
+    &.error tr:hover td {
+      background-color: #800000;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+
+      caption {
+        @extend .mb-3;
+        text-align: left;
+        font: bold 1.8rem / 1.8rem 'Raleway-Regular';
+        color: #4b4b4b;
+        letter-spacing: 1px;
+
+        &::first-letter {
+          color: #0085a7;
+        }
+      }
+
+      tbody {
+
+        tr {
+          transition: background-color .5s ease;
+
+          td {
+            @extend .p-2;
+            border: 2px solid #555555;
+            color: #e7e7e7;
+            font: normal 1.4rem / 1.4rem 'Raleway-Regular';
+            transition: background-color .5s ease;
+
+            &:first-child {
+              width: 50%;
+            }
+
+            &:last-child {
+              width: 50%;
+            }
+          }
+        }
+
+        tr:hover td {
+          background-color: #008000;
+        }
+
+        tr:nth-child(even) {
+          background-color: #acacac;
+        }
+
+        tr:nth-child(odd) {
+          background-color: #6e6e6e;
+        }
+      }
+    }
+  }
+
+}

@@ -1,0 +1,69 @@
+extends layout.pug
+
+block script
+  script.
+    $(document).ready(function () {
+
+      jQuery.expr.filters.checkVisible = function(elem) {
+        var rect = elem.getBoundingClientRect();
+        var viewHeight = Math.max(document.documentElement.clientHeight, window.innerHeight);
+
+        return !(rect.bottom < 0 || rect.top - viewHeight >= 0);
+      };
+
+      let elements = $.merge($('div.product-list'), $('div.product'));
+
+      elements.each(function (index, elem) {
+        $(elem).css({
+          'opacity': '0'
+        });
+
+        if ($(elem).is(':checkVisible')) {
+          $(elem).animate({opacity: 1}, 1000);
+        }
+      });
+
+      $(window).on('scroll', function () {
+
+        elements.each(function (index, elem) {
+
+          if ($(elem).is(':checkVisible')) {
+            $(elem).animate({opacity: 1}, 1000);
+          }
+        });
+      });
+    });
+
+
+block content
+  section.composition
+    h2 #{text.header}
+
+    article.columns
+      section.one
+        each obj in columnOne
+          div.product
+            img(src="/assets/" + obj.img, alt=obj.header)
+            h2 #{obj.header}
+            p #{obj.text}
+
+      section.two
+        each obj in columnTwo
+          div.product
+            img(src="/assets/" + obj.img, alt=obj.header)
+            h2 #{obj.header}
+            p #{obj.text}
+
+      section.three
+        h3 #{text.components}
+        each obj in columnThree
+          div.product-list
+            h4 #{obj.header}
+            ul.list
+              each item in obj.list
+                li
+                  b
+                    i= item.name + ": "
+                  = item.text
+        
+          
