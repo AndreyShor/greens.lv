@@ -2,7 +2,7 @@ let app = require('./app'),
     Paysera = require('paysera-nodejs');
 
 let paysera = new Paysera({
-  projectid: 140801,
+  projectid: 0000,
   orderid: app.get('orderid'),
   sign_password: '',
   accepturl: 'https://www.greens.lv/buy/success',
