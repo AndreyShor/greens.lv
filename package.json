@@ -5,8 +5,8 @@
   "main": "app.js",
   "scripts": {
     "start": "export NODE_ENV=production && forever start ./bin/www",
-    "prod": "export NODE_ENV=production&& node server.js",
-    "dev": "set NODE_ENV=development&& nodemon ./bin/www"
+    "prod": "export NODE_ENV=production && node server.js",
+    "dev": "export NODE_ENV=development && nodemon ./bin/www"
   },
   "repository": {
     "type": "git",
@@ -32,7 +32,6 @@
     "log-symbols": "^2.2.0",
     "method-override": "^3.0.0",
     "morgan": "^1.9.1",
-    "node": "^13.6.0",
     "node-gyp": "^6.1.0",
     "nodemailer": "^5.1.1",
     "paysera-nodejs": "^1.0.2",
@@ -40,7 +39,9 @@
     "serve-favicon": "^2.5.0"
   },
   "devDependencies": {
-    "node-sass-middleware": "^0.11.0"
+    "forever": "^4.0.3",
+    "node-sass-middleware": "^1.1.0",
+    "nodemon": "^3.1.14"
   },
   "bin": {
     "greens": "utils.js"
